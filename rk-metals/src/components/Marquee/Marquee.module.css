@@ -1,0 +1,141 @@
+.marquee {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.gold {
+  background: var(--gold-gradient);
+  color: var(--ink);
+}
+
+.dark {
+  background: var(--bg-elev);
+  border-block: 1px solid var(--line);
+  color: var(--text-muted);
+}
+
+.viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  padding-block: 18px;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll var(--speed, 38s) linear infinite;
+}
+
+.marquee:hover .track,
+.stopped .track {
+  animation-play-state: paused;
+}
+
+.group {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  padding-right: 28px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dark .item {
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.sep {
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+  transform: rotate(45deg);
+  opacity: 0.7;
+}
+
+.dark .sep {
+  background: var(--gold-500);
+  opacity: 1;
+}
+
+.toggle {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  margin-inline: 10px 14px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.gold .toggle:hover {
+  background: var(--ink);
+  color: var(--gold-on-dark);
+}
+
+.dark .toggle:hover {
+  border-color: var(--gold-400);
+  color: var(--gold-300);
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Reduced motion (OS setting or "Pause animations"): static, wrapped list */
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .group[aria-hidden] {
+    display: none;
+  }
+
+  .group {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 8px;
+  }
+}
+
+:global([data-a11y-motion="off"]) .track {
+  animation: none;
+  width: auto;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+:global([data-a11y-motion="off"]) .group[aria-hidden] {
+  display: none;
+}
+
+:global([data-a11y-motion="off"]) .group {
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 8px;
+}
+
+/* Hindi / Marathi: slightly larger ticker text */
+:global([data-script="deva"]) .item {
+  font-size: 0.94rem;
+}

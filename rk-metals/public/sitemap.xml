@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://www.rkmetals.in with the live domain (same as siteUrl in src/utils/constantValue.js) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.rkmetals.in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/about" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/about" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/about" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/about" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/about" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/about" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/about" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/about" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/about" />
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/contact" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/contact" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/contact" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/contact" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/contact" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/contact" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/contact" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/contact" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/contact" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/pipes-tubes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/pipes-tubes" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/pipes-tubes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/pipes-tubes" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/pipes-tubes</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/pipes-tubes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/pipes-tubes" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/sheets-plates</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/sheets-plates" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/sheets-plates</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/sheets-plates" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/sheets-plates</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/sheets-plates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/sheets-plates" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/flanges</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/flanges" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/flanges</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/flanges" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/flanges</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/flanges" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/flanges" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/pipe-fittings</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/pipe-fittings" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/pipe-fittings</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/pipe-fittings" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/pipe-fittings</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/pipe-fittings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/pipe-fittings" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/forged-fittings</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/forged-fittings" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/forged-fittings</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/forged-fittings" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/forged-fittings</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/forged-fittings" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/forged-fittings" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/valves-instrumentation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/valves-instrumentation" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/valves-instrumentation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/valves-instrumentation" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/valves-instrumentation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/valves-instrumentation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/valves-instrumentation" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/stainless-steel-scrap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/stainless-steel-scrap" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/stainless-steel-scrap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/stainless-steel-scrap" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/stainless-steel-scrap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/stainless-steel-scrap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/stainless-steel-scrap" />
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/ss-304-304l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/ss-304-304l" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/ss-304-304l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/ss-304-304l" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/ss-304-304l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/ss-304-304l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/ss-304-304l" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/product/ss-316-316l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/ss-316-316l" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/product/ss-316-316l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/ss-316-316l" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/product/ss-316-316l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/product/ss-316-316l" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/product/ss-316-316l" />
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/accessibility" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/accessibility" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/accessibility" />
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/accessibility" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/accessibility" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/accessibility" />
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/accessibility" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/accessibility" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/accessibility" />
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/sitemap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/sitemap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/sitemap" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/sitemap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/sitemap" />
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/hi/sitemap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/sitemap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/sitemap" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/sitemap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/sitemap" />
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.rkmetals.in/mr/sitemap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rkmetals.in/sitemap" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.rkmetals.in/hi/sitemap" />
+    <xhtml:link rel="alternate" hreflang="mr" href="https://www.rkmetals.in/mr/sitemap" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rkmetals.in/sitemap" />
+    <priority>0.3</priority>
+  </url>
+</urlset>

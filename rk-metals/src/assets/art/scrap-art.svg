@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#2a2a31"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6e08f"/>
+      <stop offset="0.45" stop-color="#d4a64a"/>
+      <stop offset="1" stop-color="#9c7425"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f3f5"/>
+      <stop offset="0.4" stop-color="#9ba2aa"/>
+      <stop offset="0.65" stop-color="#d7dbdf"/>
+      <stop offset="1" stop-color="#5a6067"/>
+    </linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#565b62"/>
+      <stop offset="0.22" stop-color="#eef0f2"/>
+      <stop offset="0.5" stop-color="#9aa1a9"/>
+      <stop offset="0.78" stop-color="#d2d6da"/>
+      <stop offset="1" stop-color="#474b51"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#8c939b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+
+  <!-- gold diamonds (business card motif) -->
+  <g fill="none" stroke="url(#gold)" stroke-width="1.6" opacity="0.6">
+    <rect x="462" y="44" width="64" height="64" transform="rotate(45 494 76)"/>
+    <rect x="496" y="84" width="64" height="64" transform="rotate(45 528 116)"/>
+    <rect x="452" y="118" width="46" height="46" transform="rotate(45 475 141)"/>
+  </g>
+
+  <!-- buy / sell exchange arrows -->
+  <g fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="300" cy="150" r="64" stroke-width="1.4" opacity="0.5"/>
+    <path d="M265 140 A36 36 0 0 1 333 134"/>
+    <path d="M322 124 L334 135 L320 144"/>
+    <path d="M335 160 A36 36 0 0 1 267 166"/>
+    <path d="M278 176 L266 165 L280 156"/>
+  </g>
+
+  <!-- floor shadow -->
+  <ellipse cx="300" cy="452" rx="230" ry="36" fill="#000" opacity="0.55"/>
+
+  <!-- sheet offcuts -->
+  <polygon points="96,420 236,352 318,402 178,470" fill="url(#sheet)"/>
+  <polygon points="178,470 318,402 318,412 178,480" fill="#3f444a"/>
+  <polygon points="96,420 178,470 178,480 96,430" fill="#6b7178"/>
+  <polygon points="318,436 446,366 512,412 384,482" fill="url(#sheet)" opacity="0.92"/>
+  <polygon points="384,482 512,412 512,421 384,491" fill="#3f444a"/>
+  <polygon points="228,300 330,262 372,300 270,338" fill="url(#sheet)" opacity="0.85"/>
+
+  <!-- pipe pieces -->
+  <g transform="rotate(-16 300 372)">
+    <rect x="176" y="344" width="200" height="58" fill="url(#pipe)"/>
+    <ellipse cx="176" cy="373" rx="15" ry="29" fill="#5e646b"/>
+    <ellipse cx="376" cy="373" rx="15" ry="29" fill="url(#rim)"/>
+    <ellipse cx="376" cy="373" rx="9" ry="19" fill="#121215"/>
+  </g>
+  <g transform="rotate(12 420 330)">
+    <rect x="360" y="312" width="130" height="40" fill="url(#pipe)"/>
+    <ellipse cx="360" cy="332" rx="10" ry="20" fill="#5e646b"/>
+    <ellipse cx="490" cy="332" rx="10" ry="20" fill="url(#rim)"/>
+    <ellipse cx="490" cy="332" rx="6" ry="13" fill="#121215"/>
+  </g>
+  <g transform="rotate(24 150 330)">
+    <rect x="96" y="316" width="110" height="34" fill="url(#pipe)"/>
+    <ellipse cx="96" cy="333" rx="9" ry="17" fill="#5e646b"/>
+    <ellipse cx="206" cy="333" rx="9" ry="17" fill="url(#rim)"/>
+    <ellipse cx="206" cy="333" rx="5" ry="11" fill="#121215"/>
+  </g>
+
+  <!-- turnings -->
+  <g fill="none" stroke="#d9dde1" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <path d="M118 452 c10 -22 34 -22 34 0 s-26 22 -26 0 s20 -22 30 -6 s-6 28 -20 20"/>
+    <path d="M430 470 c12 -20 36 -18 34 4 s-28 18 -26 -4 s24 -18 30 0 s-10 24 -22 16"/>
+    <path d="M250 486 c8 -16 28 -16 28 0 s-22 16 -20 0 s16 -16 24 -4"/>
+  </g>
+
+  <!-- label -->
+  <text x="300" y="548" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="6" fill="url(#gold)">SS 304 · 316 SCRAP</text>
+</svg>

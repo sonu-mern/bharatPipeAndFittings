@@ -1,0 +1,52 @@
+.wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 70vh;
+  padding-block: 80px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.diamonds {
+  position: absolute;
+  top: 40px;
+  right: 8%;
+  width: 220px;
+  opacity: 0.5;
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.code {
+  font-family: var(--font-display);
+  font-size: clamp(6rem, 22vw, 13rem);
+  font-weight: 700;
+  line-height: 0.9;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--gold-500);
+}
+
+.title {
+  margin-top: 18px;
+  font-size: clamp(1.8rem, calc(1.35rem + 2vw), 2.8rem);
+}
+
+.text {
+  max-width: 520px;
+  margin-top: 14px;
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+}

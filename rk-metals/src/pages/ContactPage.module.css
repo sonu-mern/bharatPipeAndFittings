@@ -1,0 +1,360 @@
+/* ---------- Contact cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 26px 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  transition: border-color 0.3s;
+}
+
+.card:hover {
+  border-color: var(--gold-line);
+}
+
+.cardIcon {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  color: var(--gold-400);
+}
+
+.cardTitle {
+  margin-bottom: 4px;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.cardLink {
+  font-weight: 600;
+  color: var(--text);
+  transition: color 0.3s;
+}
+
+.cardLink:hover {
+  color: var(--gold-300);
+}
+
+.breakAll {
+  word-break: break-all;
+}
+
+.cardText {
+  color: var(--text-muted);
+}
+
+/* ---------- Form + aside ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+}
+
+.formCard {
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, rgba(212, 166, 74, 0.06), var(--bg-card) 40%);
+}
+
+.formTitle {
+  font-size: clamp(1.8rem, calc(1.35rem + 1.5vw), 2.4rem);
+}
+
+.formIntro {
+  margin-top: 10px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.form {
+  display: grid;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.group {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.input {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--bg-input);
+  color: var(--text);
+  font-size: 0.95rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input::placeholder {
+  color: var(--text-dim);
+}
+
+/* Border change plus the global two-tone :focus-visible ring */
+.input:focus {
+  border-color: var(--gold-500);
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+select.input {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--gold-400) 50%),
+    linear-gradient(135deg, var(--gold-400) 50%, transparent 50%);
+  background-position: calc(100% - 22px) 52%, calc(100% - 16px) 52%;
+  background-size: 6px 6px;
+  background-repeat: no-repeat;
+  padding-right: 44px;
+}
+
+select.input option {
+  background: var(--bg-card);
+  color: var(--text);
+}
+
+.textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.error {
+  font-size: 0.82rem;
+  color: var(--danger);
+}
+
+.typeGroup {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.typeGroup legend {
+  margin-bottom: 10px;
+}
+
+.typeOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.typeOption {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: border-color 0.3s, color 0.3s, background-color 0.3s;
+}
+
+.typeOption input {
+  accent-color: var(--gold-500);
+  margin: 0;
+}
+
+.typeOption:has(input:focus-visible) {
+  outline: 3px solid var(--focus-outer);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--focus-inner);
+}
+
+.typeActive {
+  border-color: var(--gold-500);
+  background: rgba(212, 166, 74, 0.1);
+  color: var(--gold-200);
+}
+
+.submitRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.success {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 28px;
+  padding: 28px;
+  border: 1px solid var(--gold-line);
+  border-radius: var(--radius);
+  background: rgba(212, 166, 74, 0.06);
+}
+
+.success h3 {
+  font-size: 1.5rem;
+}
+
+.success p {
+  color: var(--text-muted);
+}
+
+.successIcon {
+  font-size: 2.6rem;
+  color: var(--success);
+}
+
+.aside {
+  display: grid;
+  gap: 16px;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+  border-radius: var(--radius);
+  background: var(--gold-gradient);
+  color: var(--ink);
+}
+
+.personIcon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--ink);
+  font-size: 1.6rem;
+  color: var(--gold-on-dark);
+}
+
+.personLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+.personName {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.personRole {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.hours,
+.tips {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.asideTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.hours ul {
+  display: grid;
+  gap: 10px;
+}
+
+.hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.hours li span:last-child {
+  text-align: right;
+  color: var(--text);
+}
+
+.tips p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.tips p + p {
+  margin-top: 10px;
+}
+
+.tips strong {
+  color: var(--gold-200);
+}
+
+@media (max-width: 1024px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cards,
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .submitRow :global(.btn) {
+    width: 100%;
+  }
+}
+
+/* Hindi / Marathi: larger form labels and card titles */
+:global([data-script="deva"]) .label,
+:global([data-script="deva"]) .cardTitle,
+:global([data-script="deva"]) .asideTitle,
+:global([data-script="deva"]) .personLabel {
+  font-size: 0.88rem;
+}

@@ -1,0 +1,47 @@
+.toggle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 1px solid var(--gold-line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--gold-300);
+  font-size: 1.25rem;
+  overflow: hidden;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.toggle:hover {
+  background: var(--gold-500);
+  color: var(--ink);
+}
+
+.icon {
+  position: absolute;
+  transition: transform 0.5s var(--ease), opacity 0.3s;
+}
+
+/* Light theme: moon visible */
+.sun {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.4);
+}
+
+.moon {
+  opacity: 1;
+  transform: none;
+}
+
+/* Dark theme: sun visible */
+.isDark .sun {
+  opacity: 1;
+  transform: none;
+}
+
+.isDark .moon {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.4);
+}

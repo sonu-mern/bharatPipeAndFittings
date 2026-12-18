@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#2a2a31"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6e08f"/>
+      <stop offset="0.45" stop-color="#d4a64a"/>
+      <stop offset="1" stop-color="#9c7425"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a5f66"/>
+      <stop offset="0.25" stop-color="#f1f3f5"/>
+      <stop offset="0.55" stop-color="#9aa1a9"/>
+      <stop offset="0.8" stop-color="#d4d8dc"/>
+      <stop offset="1" stop-color="#474b51"/>
+    </linearGradient>
+    <linearGradient id="hex" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d838b"/>
+      <stop offset="0.18" stop-color="#e6e9ec"/>
+      <stop offset="0.34" stop-color="#b4bac1"/>
+      <stop offset="0.36" stop-color="#6f757c"/>
+      <stop offset="0.64" stop-color="#d9dde1"/>
+      <stop offset="0.66" stop-color="#8d939a"/>
+      <stop offset="0.86" stop-color="#c3c8cd"/>
+      <stop offset="1" stop-color="#50555b"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4f9c"/>
+      <stop offset="0.3" stop-color="#5b93e6"/>
+      <stop offset="1" stop-color="#12346a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="1.6" opacity="0.6">
+    <rect x="462" y="44" width="64" height="64" transform="rotate(45 494 76)"/>
+    <rect x="496" y="84" width="64" height="64" transform="rotate(45 528 116)"/>
+  </g>
+
+  <!-- straight union with tubes -->
+  <ellipse cx="300" cy="330" rx="250" ry="22" fill="#000" opacity="0.5"/>
+  <rect x="56" y="232" width="150" height="40" fill="url(#tube)"/>
+  <rect x="394" y="232" width="150" height="40" fill="url(#tube)"/>
+  <path d="M196 200 h74 l8 10 v84 l-8 10 h-74 l-8 -10 v-84 z" fill="url(#hex)"/>
+  <path d="M286 212 h28 v80 h-28 z" fill="url(#tube)"/>
+  <path d="M330 200 h74 l8 10 v84 l-8 10 h-74 l-8 -10 v-84 z" fill="url(#hex)"/>
+  <g stroke="#3d4147" stroke-width="1" opacity="0.6">
+    <line x1="196" y1="200" x2="196" y2="304"/>
+    <line x1="404" y1="200" x2="404" y2="304"/>
+  </g>
+
+  <!-- male connector with blue cap -->
+  <ellipse cx="300" cy="470" rx="170" ry="16" fill="#000" opacity="0.5"/>
+  <g>
+    <rect x="150" y="410" width="58" height="44" rx="6" fill="url(#cap)"/>
+    <path d="M206 404 h70 l7 9 v38 l-7 9 h-70 l-7 -9 v-38 z" fill="url(#hex)"/>
+    <path d="M283 410 h64 l6 8 v28 l-6 8 h-64 z" fill="url(#hex)"/>
+    <rect x="353" y="414" width="96" height="36" fill="url(#tube)"/>
+    <g stroke="#3f444a" stroke-width="2" opacity="0.75">
+      <line x1="365" y1="414" x2="359" y2="450"/>
+      <line x1="377" y1="414" x2="371" y2="450"/>
+      <line x1="389" y1="414" x2="383" y2="450"/>
+      <line x1="401" y1="414" x2="395" y2="450"/>
+      <line x1="413" y1="414" x2="407" y2="450"/>
+      <line x1="425" y1="414" x2="419" y2="450"/>
+      <line x1="437" y1="414" x2="431" y2="450"/>
+    </g>
+  </g>
+
+  <text x="300" y="548" text-anchor="middle" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="5" fill="url(#gold)">SS 316 TUBE FITTINGS</text>
+</svg>

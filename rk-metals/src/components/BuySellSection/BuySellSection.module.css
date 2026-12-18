@@ -1,0 +1,136 @@
+.panels {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
+  gap: 0;
+}
+
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: clamp(28px, 4vw, 48px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, var(--bg-soft), var(--bg-card) 60%);
+  overflow: hidden;
+}
+
+.panel::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -60px;
+  width: 180px;
+  height: 180px;
+  border: 1px solid var(--gold-line);
+  transform: rotate(45deg);
+  opacity: 0.6;
+}
+
+.panelGold {
+  border-color: transparent;
+  background: var(--gold-gradient);
+  color: var(--ink);
+}
+
+.panelGold::after {
+  border-color: rgba(11, 11, 12, 0.3);
+}
+
+.badge {
+  padding: 6px 14px;
+  border: 1px solid var(--gold-line);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+}
+
+.panelGold .badge {
+  border-color: rgba(11, 11, 12, 0.4);
+  color: var(--ink);
+}
+
+.icon {
+  font-size: 2.6rem;
+  color: var(--gold-400);
+}
+
+.panelGold .icon {
+  color: var(--ink);
+}
+
+.title {
+  font-size: clamp(1.5rem, calc(1.125rem + 1.3vw), 2rem);
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.panelGold .list li {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.list svg {
+  flex-shrink: 0;
+  margin-top: 5px;
+  color: var(--gold-400);
+}
+
+.panelGold .list svg {
+  color: var(--ink);
+}
+
+.panel :global(.btn) {
+  margin-top: auto;
+}
+
+.amp {
+  align-self: center;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  margin-inline: -42px;
+  border: 1px solid var(--gold-line);
+  border-radius: 50%;
+  background: var(--bg);
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-style: italic;
+  color: var(--gold-300);
+  box-shadow: 0 0 0 10px var(--bg);
+}
+
+@media (max-width: 860px) {
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .amp {
+    justify-self: center;
+    margin: -30px 0;
+    width: 68px;
+    height: 68px;
+    font-size: 2.1rem;
+  }
+}

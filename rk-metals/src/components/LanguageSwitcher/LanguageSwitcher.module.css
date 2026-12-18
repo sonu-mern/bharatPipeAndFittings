@@ -1,0 +1,135 @@
+/* ---------- Dropdown (top bar) ---------- */
+.menu {
+  position: relative;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 30px;
+  padding: 3px 10px;
+  border: 1px solid var(--gold-line);
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+  transition: border-color 0.25s, color 0.25s;
+}
+
+.trigger:hover {
+  border-color: var(--gold-400);
+  color: var(--gold-300);
+}
+
+.globe {
+  font-size: 1.05rem;
+  color: var(--gold-400);
+}
+
+.caret {
+  font-size: 0.8rem;
+  transition: transform 0.3s var(--ease);
+}
+
+.caretOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 160;
+  display: grid;
+  gap: 2px;
+  min-width: 200px;
+  padding: 8px;
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--gold-500);
+  border-radius: 12px;
+  background: var(--bg-card);
+  box-shadow: var(--shadow-lg);
+}
+
+.dropdown[hidden] {
+  display: none;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--text);
+  transition: background-color 0.2s;
+}
+
+.option:hover {
+  background: var(--bg-soft);
+}
+
+.native {
+  font-weight: 600;
+}
+
+.english {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.check {
+  margin-left: auto;
+  color: var(--gold-400);
+}
+
+.current .native {
+  color: var(--gold-300);
+}
+
+/* ---------- Inline (mobile menu) ---------- */
+.inline {
+  display: grid;
+  gap: 10px;
+}
+
+.inlineTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.inlineList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.inline .option {
+  justify-content: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.inline .current {
+  border-color: transparent;
+  background: var(--gold-gradient);
+}
+
+.inline .current .native {
+  color: var(--ink);
+}
+
+:global([data-script="deva"]) .inlineTitle {
+  font-size: 0.86rem;
+}

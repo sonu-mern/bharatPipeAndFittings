@@ -1,0 +1,92 @@
+.wrap {
+  position: relative;
+  padding-block: clamp(32px, 5vw, 64px) clamp(56px, 7vw, 88px);
+}
+
+.band {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  align-items: center;
+  gap: 32px;
+  padding: clamp(32px, 5vw, 56px) clamp(28px, 5vw, 64px) clamp(32px, 5vw, 56px) clamp(64px, 8vw, 120px);
+  border-radius: var(--radius-lg);
+  background: var(--gold-gradient);
+  color: var(--ink);
+  overflow: hidden;
+  box-shadow: 0 30px 60px -30px rgba(212, 166, 74, 0.45);
+}
+
+.stripes {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: clamp(44px, 6vw, 80px);
+  height: auto;
+}
+
+.diamonds {
+  position: absolute;
+  right: -30px;
+  top: -40px;
+  width: 220px;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.copy {
+  position: relative;
+}
+
+.kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-top: 12px;
+  font-size: clamp(1.6rem, calc(1.2rem + 1.6vw), 2.4rem);
+  font-weight: 700;
+  max-width: 640px;
+}
+
+.text {
+  margin-top: 12px;
+  max-width: 560px;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.actions {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .band {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 520px) {
+  .band {
+    padding-left: 28px;
+  }
+
+  .stripes {
+    display: none;
+  }
+
+  .actions :global(.btn) {
+    width: 100%;
+  }
+}

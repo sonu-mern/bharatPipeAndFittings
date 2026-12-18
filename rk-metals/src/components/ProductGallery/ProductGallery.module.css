@@ -1,0 +1,148 @@
+.gallery {
+  display: grid;
+  gap: 12px;
+}
+
+.main {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-media);
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.7s var(--ease);
+}
+
+.active {
+  opacity: 1;
+}
+
+.corner {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 38px;
+  height: 38px;
+  border-top: 2px solid var(--gold-500);
+  border-left: 2px solid var(--gold-500);
+  pointer-events: none;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--gold-line);
+  border-radius: 50%;
+  background: rgba(10, 10, 11, 0.72);
+  color: var(--gold-on-dark);
+  font-size: 1.1rem;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: opacity 0.3s, background-color 0.3s;
+}
+
+.playToggle {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--gold-line);
+  border-radius: 50%;
+  background: rgba(10, 10, 11, 0.78);
+  color: var(--gold-on-dark);
+  font-size: 1rem;
+}
+
+.playToggle:hover {
+  background: var(--gold-500);
+  color: var(--ink);
+}
+
+.prev {
+  left: 12px;
+}
+
+.next {
+  right: 12px;
+}
+
+.main:hover .arrow,
+.arrow:focus-visible {
+  opacity: 1;
+}
+
+.arrow:hover {
+  background: var(--gold-500);
+  color: var(--ink);
+}
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 10px;
+}
+
+.thumb {
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-media);
+  overflow: hidden;
+  opacity: 0.6;
+  transition: opacity 0.3s, border-color 0.3s;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb:hover,
+.thumbActive {
+  opacity: 1;
+  border-color: var(--gold-500);
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  aspect-ratio: 4 / 3;
+  border: 1px dashed var(--gold-line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
+.placeholder svg {
+  font-size: 2rem;
+  color: var(--gold-500);
+}
+
+@media (hover: none) {
+  .arrow {
+    opacity: 1;
+  }
+}

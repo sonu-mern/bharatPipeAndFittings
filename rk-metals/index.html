@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <script>
+      // Apply the saved (or default) theme before first paint so the page never flashes.
+      // DEFAULT_THEME: "dark" (brand look), "light", or "system" (follow the visitor's device)
+      (function () {
+        var DEFAULT_THEME = "dark";
+        var theme = DEFAULT_THEME;
+        try {
+          var saved = localStorage.getItem("rk-theme");
+          if (saved === "light" || saved === "dark") theme = saved;
+        } catch (e) {}
+        if (theme === "system") {
+          theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        var root = document.documentElement;
+        root.setAttribute("data-theme", theme);
+        root.setAttribute("data-theme-default", DEFAULT_THEME);
+
+        // Saved accessibility options (text size, contrast...) - keep in sync with src/a11y/A11yProvider.jsx
+        var a11y = {};
+        try {
+          a11y = JSON.parse(localStorage.getItem("rk-a11y") || "{}") || {};
+        } catch (e) {}
+        var scale = [90, 100, 112.5, 125, 137.5, 150].indexOf(a11y.textScale) > -1 ? a11y.textScale : 100;
+        root.style.setProperty("--a11y-text-scale", String(scale / 100));
+        if (scale > 100) root.setAttribute("data-a11y-large-text", "");
+        if (a11y.highContrast === true) root.setAttribute("data-contrast", "high");
+        if (a11y.highlightLinks === true) root.setAttribute("data-a11y-links", "on");
+        if (a11y.readableFont === true) root.setAttribute("data-a11y-font", "readable");
+        if (a11y.textSpacing === true) root.setAttribute("data-a11y-spacing", "on");
+        if (a11y.pauseMotion === true) root.setAttribute("data-a11y-motion", "off");
+        if (a11y.bigCursor === true) root.setAttribute("data-a11y-cursor", "big");
+
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute(
+            "content",
+            a11y.highContrast === true ? "#000000" : theme === "light" ? "#f7f4ee" : "#0a0a0b"
+          );
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    />
+
+    <title>RK Metals | Buy &amp; Sell Stainless Steel 304 &amp; 316 Pipes, Plates, Flanges, Fittings &amp; Scrap</title>
+    <meta
+      name="description"
+      content="RK Metals buys and sells Stainless Steel 304 & 316 pipes, plates, flanges, fittings, valves and scrap materials. Call +91 83690 04485 for the best rates."
+    />
+    <meta name="author" content="RK Metals" />
+
+    <meta property="og:title" content="RK Metals | Buy & Sell Stainless Steel 304 & 316" />
+    <meta
+      property="og:description"
+      content="Stainless Steel 304 & 316 pipes, plates, flanges, fittings, valves and scrap materials. Fair rates, genuine grades, quick replies."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.rkmetals.in/" />
+    <meta property="og:image" content="https://www.rkmetals.in/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://www.rkmetals.in/og-image.png" />
+  </head>
+
+  <body>
+    <noscript>
+      RK Metals - Stainless Steel 304 &amp; 316 buy &amp; sell. Call +91 83690 04485 or email
+      rajkumarmahto925@gmail.com.
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+.button {
+  position: fixed;
+  right: clamp(16px, 3vw, 28px);
+  bottom: clamp(16px, 3vw, 28px);
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 58px;
+  padding: 0 10px;
+  border: 1px solid var(--gold-500);
+  border-radius: 999px;
+  background: var(--ink);
+  box-shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.8), 0 0 0 6px rgba(212, 166, 74, 0.08);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  border: 1px solid var(--gold-400);
+  /* Two pulses (< 5 s) then stops, so it never distracts (WCAG 2.2.2) */
+  animation: ping 2.4s var(--ease) 2;
+  pointer-events: none;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  color: var(--whatsapp);
+}
+
+.label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--gold-on-dark);
+  transition: max-width 0.4s var(--ease), padding 0.4s var(--ease);
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.button:hover .label,
+.button:focus-visible .label {
+  max-width: 140px;
+  padding-right: 8px;
+}
+
+@keyframes ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  80%,
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}

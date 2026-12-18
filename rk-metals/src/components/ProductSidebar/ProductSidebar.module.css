@@ -1,0 +1,117 @@
+.box {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.title {
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.list {
+  display: grid;
+  gap: 4px;
+}
+
+.link {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.link:hover {
+  background: var(--bg-soft);
+  color: var(--text);
+}
+
+.icon {
+  font-size: 1.2rem;
+  color: var(--gold-400);
+}
+
+.caret {
+  opacity: 0.5;
+  transition: transform 0.3s var(--ease), opacity 0.3s;
+}
+
+.link:hover .caret {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+.active {
+  background: var(--gold-gradient);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.active:hover {
+  background: var(--gold-gradient);
+  color: var(--ink);
+}
+
+.active .icon,
+.active .caret {
+  color: var(--ink);
+  opacity: 1;
+}
+
+.contact {
+  border-color: transparent;
+  background: var(--gold-gradient);
+  color: var(--ink);
+}
+
+.contactTitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.contactText {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.contactActions {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.mail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.mail:hover {
+  text-decoration: underline;
+}
+
+/* Hindi / Marathi: larger box titles */
+:global([data-script="deva"]) .title {
+  font-size: 0.86rem;
+}

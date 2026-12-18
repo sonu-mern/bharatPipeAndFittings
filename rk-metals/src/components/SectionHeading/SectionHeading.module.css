@@ -1,0 +1,35 @@
+.heading {
+  max-width: 760px;
+  margin-bottom: clamp(36px, 5vw, 56px);
+}
+
+.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.center :global(.eyebrow)::after {
+  content: "";
+  width: 34px;
+  height: 1px;
+  background: var(--gold-gradient);
+}
+
+.title {
+  margin-top: 18px;
+  font-size: clamp(2rem, calc(1.5rem + 2.1vw), 3.2rem);
+}
+
+.title em {
+  font-style: italic;
+  background: var(--gold-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.description {
+  margin-top: 18px;
+  color: var(--text-muted);
+  font-size: 1.02rem;
+}

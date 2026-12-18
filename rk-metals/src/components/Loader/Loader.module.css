@@ -1,0 +1,42 @@
+.wrap {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+}
+
+.ring {
+  position: relative;
+  width: 84px;
+  height: 84px;
+  display: grid;
+  place-items: center;
+}
+
+.ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: var(--gold-400);
+  border-right-color: var(--gold-700);
+  animation: spin 1s linear infinite;
+}
+
+.mark {
+  width: 56px;
+  height: 56px;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.55;
+  }
+}

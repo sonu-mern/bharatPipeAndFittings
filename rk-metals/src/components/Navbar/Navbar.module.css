@@ -1,0 +1,475 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--header-bg);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.scrolled {
+  background: var(--header-bg-scrolled);
+  border-bottom-color: var(--line);
+  box-shadow: var(--shadow-header);
+}
+
+.bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  /* min-height (not height) so enlarged text never overflows the bar */
+  min-height: var(--header-h);
+  padding-block: 8px;
+}
+
+.brand {
+  flex-shrink: 0;
+}
+
+/* ---------- Desktop nav ---------- */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border: 0;
+  background: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: color 0.3s;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 4px;
+  height: 1px;
+  background: var(--gold-gradient);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s var(--ease);
+}
+
+.link:hover,
+.active {
+  color: var(--text);
+}
+
+.link:hover::after,
+.active::after {
+  transform: scaleX(1);
+}
+
+.caret {
+  transition: transform 0.3s var(--ease);
+}
+
+.caretOpen {
+  transform: rotate(180deg);
+}
+
+/* ---------- Mega menu ---------- */
+.megaWrap {
+  position: static;
+}
+
+.mega {
+  position: absolute;
+  top: calc(100% - 4px);
+  left: clamp(18px, 4vw, 32px);
+  right: clamp(18px, 4vw, 32px);
+  display: grid;
+  grid-template-columns: 1.7fr 0.9fr 0.9fr;
+  gap: 28px;
+  padding: 28px;
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--gold-500);
+  border-radius: 0 0 var(--radius) var(--radius);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-lg);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), visibility 0s linear 0.25s;
+}
+
+.megaOpen {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.megaTitle {
+  margin-bottom: 14px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.megaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 12px;
+}
+
+.megaItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.25s;
+}
+
+.megaItem:hover {
+  background: var(--bg-soft);
+}
+
+.megaIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 1px solid var(--gold-line);
+  border-radius: 10px;
+  color: var(--gold-300);
+  font-size: 1.25rem;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.megaItem:hover .megaIcon {
+  background: var(--gold-500);
+  color: var(--ink);
+}
+
+.megaName {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.megaLine {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-dim);
+  line-height: 1.4;
+}
+
+.megaAll {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding-left: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.megaList {
+  display: grid;
+  gap: 8px;
+}
+
+.megaGrade {
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+.megaGrade:hover {
+  border-color: var(--gold-line);
+  background: var(--bg-soft);
+}
+
+.megaGradeName {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--gold-200);
+}
+
+.megaCta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border-radius: var(--radius);
+  background: var(--gold-gradient);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.megaCtaIcon {
+  font-size: 2rem;
+}
+
+.megaCtaTitle {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.megaCtaText {
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.megaCtaLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ---------- Actions ---------- */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconBtn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--gold-line);
+  border-radius: 50%;
+  color: var(--gold-300);
+  font-size: 1.2rem;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.iconBtn:hover {
+  background: var(--gold-500);
+  color: var(--ink);
+}
+
+.quoteBtn {
+  min-height: 44px;
+  padding: 10px 22px;
+}
+
+.menuBtn {
+  display: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.4rem;
+}
+
+/* ---------- Mobile drawer ---------- */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0s linear 0.3s;
+}
+
+.backdropOpen {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  width: min(420px, 100%);
+  padding: 20px 24px 28px;
+  background: var(--bg);
+  border-left: 1px solid var(--gold-line);
+  overflow-y: auto;
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform 0.4s var(--ease), visibility 0s linear 0.4s;
+}
+
+.drawerOpen {
+  transform: none;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.drawerHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.drawerHead .menuBtn {
+  display: grid;
+}
+
+.drawerNav {
+  display: flex;
+  flex-direction: column;
+  padding-block: 16px;
+}
+
+.drawerLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 4px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  text-align: left;
+  color: var(--text);
+}
+
+.drawerActive {
+  color: var(--gold-300);
+}
+
+.drawerSub {
+  display: grid;
+  gap: 2px;
+  padding: 10px 0 14px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.drawerSub[hidden] {
+  display: none;
+}
+
+.drawerSubLink {
+  padding: 8px 4px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.drawerSubLink:hover {
+  color: var(--gold-300);
+}
+
+.drawerFoot {
+  display: grid;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.drawerLanguage {
+  padding-bottom: 16px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+@media (max-width: 1180px) {
+  .link {
+    padding: 10px 10px;
+    letter-spacing: 0.08em;
+  }
+
+  .link::after {
+    left: 10px;
+    right: 10px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .nav {
+    display: none;
+  }
+
+  .menuBtn {
+    display: grid;
+  }
+}
+
+@media (max-width: 560px) {
+  .quoteBtn {
+    display: none;
+  }
+}
+
+/* Phones: the top bar already shows the number and the theme lives in Accessibility Options */
+@media (max-width: 480px) {
+  .callBtn,
+  .themeBtn {
+    display: none;
+  }
+
+  .bar {
+    gap: 10px;
+  }
+
+  .actions {
+    gap: 8px;
+  }
+}
+
+/* Enlarged text (A+): switch to the menu button so links never overflow the header */
+:global([data-a11y-large-text]) .nav {
+  display: none;
+}
+
+:global([data-a11y-large-text]) .menuBtn {
+  display: grid;
+}
+
+:global([data-a11y-large-text]) .quoteBtn {
+  display: none;
+}
+
+/* Hindi / Marathi: slightly larger labels (no capitals to carry them) */
+:global([data-script="deva"]) .link {
+  font-size: 0.92rem;
+}
+
+:global([data-script="deva"]) .megaTitle,
+:global([data-script="deva"]) .megaAll,
+:global([data-script="deva"]) .megaCtaLink {
+  font-size: 0.84rem;
+}
